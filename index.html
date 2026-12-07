@@ -1,128 +1,131 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#180b19">
-  <title>If My Heart Could Speak 💗</title>
+  <meta name="description" content="A little universe made with love for Lakshita.">
+  <title>Together 💗 | Rishuuu & Lakshita</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="stars" id="stars"></div>
-  <div class="decorations" id="decorations"></div>
+  <div class="stars" id="stars" aria-hidden="true"></div>
+  <div class="floating-hearts" id="floatingHearts" aria-hidden="true"></div>
 
   <header class="topbar">
-    <a class="brand" href="#">R <span>♡</span> L</a>
+    <a class="brand" href="#home">R <span>♡</span> L</a>
     <button class="music-button" id="musicButton" type="button">♫ Play our song</button>
   </header>
 
-  <audio id="bgMusic" src="song.mp3" loop preload="none"></audio>
+  <audio id="bgMusic" loop preload="metadata">
+    <source src="The Neighbourhood - Reflections (Lyrics) - Aura Melodies.mp3" type="audio/mpeg">
+  </audio>
 
   <main>
-    <section class="hero">
-      <p class="eyebrow">A little universe made with love</p>
-      <h1>If My Heart<br>Could Speak</h1>
-      <p class="hero-to">For my Lakshitaaa 💗</p>
-      <p class="hero-copy">
-        Some feelings are too big for ordinary words.
-        So I made you a little place where mine can live.
-      </p>
-      <a class="primary-button" href="#welcome">Open your little world <span>♡</span></a>
-      <div class="hero-heart">♡</div>
-      <p class="scroll-note">scroll slowly, jaan ↓</p>
+    <section class="hero" id="home">
+      <div class="hero-copy-wrap">
+        <p class="eyebrow">a tiny universe made with love</p>
+        <h1>For my<br><span>Lakshitaaa</span></h1>
+        <p class="hero-subtitle">A little place for all the feelings I can't fit into ordinary messages.</p>
+        <a class="primary-button" href="#welcome">Open your little world ♡</a>
+        <p class="scroll-note">scroll slowly, meri jaan ↓</p>
+      </div>
+      <figure class="hero-photo photo-frame">
+        <img id="heroPhoto" alt="A favourite photo of Lakshita" loading="eager">
+        <figcaption>my favourite view 💗</figcaption>
+      </figure>
+      <div class="hero-glow" aria-hidden="true"></div>
     </section>
 
     <section class="section welcome" id="welcome">
-      <p class="eyebrow">Before you begin</p>
-      <h2>Hellooo, my babbyyy 💗</h2>
-      <p>
-        I don't know exactly when you will open this, or what kind of day
-        you will be having. But I hope this little corner of the internet
-        makes you smile, even if only for a moment.
-      </p>
-      <p>
-        This isn't a page asking you to promise anything. It's simply a
-        collection of feelings I wanted to express honestly. Read it at
-        your own pace, skip anything you want, and remember that your
-        feelings matter too.
-      </p>
+      <div class="section-copy">
+        <p class="eyebrow">before you begin</p>
+        <h2>Helloooo meri babbyyy 💗</h2>
+        <p>Hiii meri betuuu, meri cutieee, meri pyaari si penguinnn. I made this little corner of the internet because sometimes my messages feel too small for all the pyaar I want to send your way.</p>
+        <p>Yahaan koi pressure nahi hai, jaan. Bas meri taraf se thoda sa pyaar, kuch yaadein, kuch silly si baatein aur woh feelings jo main kabhi kabhi properly bol nahi paata. Read it slowly, smile if you feel like it, and be your lovely self.</p>
+      </div>
+      <figure class="welcome-photo photo-frame">
+        <img id="welcomePhoto" alt="Lakshita smiling" loading="lazy">
+        <figcaption>meri sunshine ☁️</figcaption>
+      </figure>
     </section>
 
     <section class="section letters" id="letters">
-      <p class="eyebrow">Words from my heart</p>
-      <h2>Twenty little letters</h2>
-      <p class="section-subtitle">Each one holds a different piece of what I feel.</p>
-
-      <div class="letter-card">
-        <div class="letter-top">
-          <span id="letterNumber">LETTER 01 / 20</span>
-          <span class="tiny-heart">♡</span>
+      <p class="eyebrow">little notes from your rishuuu</p>
+      <h2>20 letters, all for you 💌</h2>
+      <p class="section-subtitle">Every letter comes with a little photo and a whole lot of affection.</p>
+      <article class="letter-card">
+        <figure class="letter-photo photo-frame">
+          <img id="letterPhoto" alt="Lakshita photo for this letter" loading="lazy">
+          <figcaption id="letterPhotoCaption">a little piece of you 💗</figcaption>
+        </figure>
+        <div class="letter-content">
+          <div class="letter-top"><span id="letterNumber">LETTER 01 / 20</span><span>♡</span></div>
+          <h3 id="letterTitle">To my favourite person</h3>
+          <div id="letterText" class="letter-text"></div>
+          <div class="letter-navigation">
+            <button id="prevLetter" class="secondary-button" type="button">← Previous</button>
+            <span id="letterCounter">01 / 20</span>
+            <button id="nextLetter" class="primary-button" type="button">Next letter →</button>
+          </div>
         </div>
-        <h3 id="letterTitle">To my favourite person</h3>
-        <div id="letterText" class="letter-text"></div>
-        <div class="letter-navigation">
-          <button id="prevLetter" class="secondary-button" type="button">← Previous</button>
-          <span id="letterCounter">01 / 20</span>
-          <button id="nextLetter" class="primary-button" type="button">Next letter →</button>
-        </div>
-      </div>
-
-      <div class="letter-dots" id="letterDots"></div>
+      </article>
+      <div class="letter-dots" id="letterDots" aria-label="Choose a letter"></div>
     </section>
 
     <section class="section gallery" id="gallery">
-      <p class="eyebrow">A face that makes me smile</p>
-      <h2>Your little gallery 💗</h2>
-      <p class="section-subtitle">
-        Fifty moments of your beautiful existence. Tap a photo to see it closer.
-      </p>
+      <p class="eyebrow">50 little reasons to smile</p>
+      <h2>Your gallery, meri jaan 💗</h2>
+      <p class="section-subtitle">Every picture has its own little magic. Tap any photo to see it bigger.</p>
       <div class="photo-grid" id="photoGrid"></div>
     </section>
 
-    <section class="section final-letter">
-      <p class="eyebrow">One last thing</p>
-      <h2>My sweetest Lakshitaaa</h2>
-      <div class="final-card">
-        <p>
-          If there is one thing I want you to take from this little website,
-          it is that you are allowed to be yourself. You don't have to hide
-          your doubts, pretend to be happy, or say things just to make me
-          feel better.
-        </p>
-        <p>
-          I care about you, and I want whatever we build to be honest,
-          comfortable, and beautiful for both of us. I want us to laugh,
-          understand each other, communicate, grow, and make memories
-          without either of us feeling pressured to be someone else.
-        </p>
-        <p>
-          Thank you for being a part of my story, Lakshitaaa. I hope life
-          gives you countless reasons to smile. And whenever you need a
-          reminder that someone is wishing good things for you, remember
-          this little website.
-        </p>
-        <p class="signature">With all my love,<br><span>Your Rishuuu 💗</span></p>
+    <section class="section promise-section" id="little-things">
+      <figure class="promise-photo photo-frame">
+        <img id="promisePhoto" alt="Another lovely photo of Lakshita" loading="lazy">
+        <figcaption>always cheering for you 💗</figcaption>
+      </figure>
+      <div class="section-copy">
+        <p class="eyebrow">a little promise</p>
+        <h2>My sweetest babbygurl</h2>
+        <p>Meri jaan, I don't need you to be happy every second or pretend that everything is perfect. I want you to feel safe being yourself — goofy, sleepy, excited, quiet, dramatic, or completely random.</p>
+        <p>I want to keep learning how to listen better, understand you better, and show my care in ways that feel good to you too. Tumhari feelings matter karti hain, malkinn. Always. 💗</p>
       </div>
     </section>
 
-    <footer>
-      <div class="footer-heart">♡</div>
-      <p>Made with love, just for Lakshita</p>
-      <span>Rishabh ♡ Lakshita</span>
-    </footer>
+    <section class="section final-letter" id="final">
+      <p class="eyebrow">one last note, my love</p>
+      <h2>To my forever favourite girl</h2>
+      <figure class="final-photo photo-frame">
+        <img id="finalPhoto" alt="A special final photo of Lakshita" loading="lazy">
+        <figcaption>Rishuuu's favourite human 💗</figcaption>
+      </figure>
+      <div class="final-card">
+        <p>Meri pyaari Lakshitaaa, thank you for being you. Thank you for the random talks, the silly moments, the smiles, the memories, and all those tiny things that become special without even trying.</p>
+        <p>I can't promise to be perfect, but I can keep choosing honesty, patience, kindness and effort. I hope we keep making memories that feel warm, keep laughing at the most random things, and keep giving each other room to grow.</p>
+        <p>Whenever you come back to this little website, I hope it reminds you that you are appreciated, that your happiness matters, and that someone is always wishing beautiful things for you.</p>
+        <p class="signature">With sooo much pyaar,<br><span>Your Rishuuu 💗</span></p>
+      </div>
+    </section>
   </main>
 
+  <footer>
+    <div class="footer-heart">♡</div>
+    <p>Made with all my heart, just for Lakshita</p>
+    <span>Rishabh ♡ Lakshita</span>
+  </footer>
+
   <div class="lightbox" id="lightbox" aria-hidden="true">
-    <button class="close-lightbox" id="closeLightbox" type="button" aria-label="Close">×</button>
+    <button class="close-lightbox" id="closeLightbox" type="button" aria-label="Close photo">×</button>
     <button class="lightbox-arrow" id="lightboxPrev" type="button" aria-label="Previous photo">‹</button>
     <img id="lightboxImage" src="" alt="Lakshita photo">
     <button class="lightbox-arrow" id="lightboxNext" type="button" aria-label="Next photo">›</button>
     <p id="lightboxCaption"></p>
   </div>
-
   <script src="script.js"></script>
 </body>
 </html>
