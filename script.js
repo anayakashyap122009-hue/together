@@ -1,7 +1,7 @@
 
 document.addEventListener("DOMContentLoaded", () => {
 
-  // YOUR ORIGINAL UPLOADED PHOTO FILENAMES
+  // ALL 50 ORIGINAL PHOTO FILENAMES — UNCHANGED
   const photos = [
     "IMG_20260113_155227_290.jpg",
     "IMG_20260113_160405_109.jpg",
@@ -55,185 +55,283 @@ document.addEventListener("DOMContentLoaded", () => {
     "Snapchat-866842522.jpg"
   ];
 
-  // 20 PERSONAL LETTERS FROM RISHUUU 💗
+  // 20 LONG ENGLISH LOVE LETTERS FROM RISHUU 💗
   const letters = [
     {
-      title: "To my cutuuu babbyjaann",
-      text: `Helloooo meri sabse pyaariii babbyyyy 💗
+      title: "To My Cutest Babbyjaann",
+      text: `Helloooo my sweetest babbyyyy, my precious little girl, my favourite person. 💗
 
-Kabhi kabhi mujhe sach mein samajh nahi aata ki shuru kahaan se karoon, kyunki tumhare liye mere dil mein itni saari baatein hain. Meri betuuu, tumhari smile, tumhari random baatein, tumhara cute sa nakhra aur tumhara woh apna sa andaaz mere din ko kitna pyaara bana deta hai, shayad main words mein kabhi poora explain hi nahi kar paaunga.
+Sometimes I genuinely don't know where to begin when it comes to writing about you, because there are so many feelings inside my heart that a few paragraphs could never completely explain. You have become such a beautiful part of my everyday thoughts. Your smile, your random conversations, your adorable little habits and even the smallest things about you have a special place in my heart.
 
-Maine yeh website isliye banayi kyunki main chahta tha tumhare paas ek aisi jagah ho jahan tum jab chaaho aa sako aur meri taraf se thoda sa pyaar feel kar sako. I loveeeee youuu meri jaan, more than these little paragraphs can ever say. 💗`
+I made this little website because I wanted to create something that belongs to our memories. Something you can open whenever you miss me, whenever you want a smile, or simply whenever you feel like remembering how special you are to me. Every picture, every letter and every little detail has been added with so much love.
+
+My babby, I hope you never forget how precious you are. I don't need a special occasion to appreciate you. I want to remind you on ordinary days too. I loveeeee youuu sooooo muchhh, my beautiful Lakshitaaa. 💗`
     },
     {
-      title: "Meri pyaari si penguinnn",
-      text: `Oiii meri penguinnnn, meri chhoti si cutieee 💗
+      title: "My Little Penguin",
+      text: `Helloooo my adorable penguinnnn, my little cutieee. 💗
 
-Tumhe pata hai, mujhe tumhari chhoti chhoti baatein kitni pyaari lagti hain? Kabhi tumhara random sa message, kabhi tumhara hasi mazaak, kabhi tumhara mood aur kabhi bina kisi reason ke tumhara yaad aa jaana. These tiny things make ordinary days feel a little more special.
+There are so many tiny things about you that make me smile. Sometimes it's the way you talk, sometimes it's your random jokes, sometimes it's your expressions, and sometimes it's simply the thought of you that suddenly makes an ordinary moment feel special.
 
-Main chahta hoon tum hamesha apni asli wali self raho. Goofy hona hai toh goofy raho, sleepy hona hai toh sleepy, chup rehna hai toh woh bhi bilkul okay. Tumhe mere saamne perfect banne ki zaroorat nahi hai, meri jaan. Tum jaisi ho, waise hi pyaari ho. 💗`
+I hope you always feel comfortable being your real self around me. You never have to pretend to be happy when you're not, act perfect when you're tired, or hide your feelings just to make everything seem okay. You can be silly, sleepy, excited, quiet, dramatic or completely random. All those little versions of you deserve kindness and understanding.
+
+I want to keep discovering new things about you, listening to your stories and learning what makes your eyes light up. Never stop being the unique and wonderful girl you are, my penguinnn. You are so precious, my babby. 💗`
     },
     {
-      title: "Your smile, my sunshine",
-      text: `Meri sunshineee, meri Lakshitaaa 💗
+      title: "Your Smile Is My Sunshine",
+      text: `My beautiful sunshineee, my Lakshitaaa. 💗
 
-Agar main tumhari smile ko kisi cheez se compare karoon toh shayad woh ek peaceful si subah hogi, jahan sab kuch halka, warm aur beautiful lagta hai. I hope tumhare paas hamesha smile karne ke reasons ho, tumhare favourite songs ho, yummy food ho, cute surprises ho aur aise log ho jo tumhe dil se samjhein.
+If I could describe your smile, I would compare it to the warmest morning sunshine. It has this beautiful way of making everything feel a little lighter. Even the thought of you smiling can make me smile without realising it.
 
-Aur jab kabhi din thoda difficult ho, toh please yaad rakhna ki tumhe har waqt strong ya cheerful dikhne ki zaroorat nahi. Rest lena, rona, complain karna, ya bas quiet rehna — sab allowed hai. I am always wishing the softest and happiest things for you, meri betu. 💗`
+I wish you a life filled with countless reasons to laugh. I hope you get to experience beautiful places, discover your favourite things, listen to songs that make your heart happy and achieve everything you dream about. You deserve days that feel peaceful and moments that make you genuinely excited about life.
+
+And sweetheart, please remember that you don't have to smile every single day. You are allowed to feel tired, confused or upset. You never have to hide your difficult moments. I hope I can always be someone who listens patiently and tries to understand you.
+
+Keep smiling whenever your heart feels like it, my sunshine. The world deserves to see that beautiful smile of yours. 💗`
     },
     {
-      title: "A little appreciation for you",
-      text: `Meri malkinnnn, aaj bas tumhari appreciation karni haiii 💗
+      title: "A Little Appreciation For You",
+      text: `My beautiful malkinnnn, today this entire letter is dedicated to appreciating you. 💗
 
-Tum mein bahut si aisi baatein hain jo shayad tum khud notice bhi nahi karti. Tumhara apna perspective, tumhari baatein, tumhara sense of humour, tumhari little habits — all these things make you uniquely you. Main tumhe kisi imaginary perfect person ki tarah nahi dekhta. Mujhe tumhari real personality pyaari lagti hai.
+I wish you could sometimes see yourself through my eyes. You would notice so many beautiful little qualities that you might not even recognise in yourself. Your personality, your sense of humour, your expressions, your thoughts and the way you see the world make you someone truly special.
 
-Thank you for being a part of my life and for all the little moments we've shared. I hope tum khud ko bhi utni hi kindness do jitni kindness tum deserve karti ho. Lots and lots of pyaar, meri cutieee. 💗`
+I don't admire you because I imagine you to be a perfect person. I appreciate you because you are a real person with your own opinions, emotions, dreams, strengths and imperfections. You don't have to change yourself to become somebody else's idea of perfect.
+
+Thank you for every conversation, every laugh, every memory and every little moment we have shared. I hope you always receive the same kindness that you give to the people around you. And most importantly, I hope you learn to appreciate yourself as much as you deserve.
+
+You are wonderful, my cutieee, and I hope you never forget that. 💗`
     },
     {
-      title: "When I miss you",
-      text: `Meri jaan, jab tum yaad aati ho na, toh kabhi kabhi ek simple sa message bhi poora din bana deta hai. 💗
+      title: "Whenever I Miss You",
+      text: `My jaan, sometimes I miss you in the smallest and most unexpected moments. 💗
 
-Kabhi koi song sunke tum yaad aa jaati ho, kabhi koi random si cheez dekh ke lagta hai ki yeh tumhe dikhani chahiye, aur kabhi bas mann karta hai tumse thodi der baat kar loon. It is funny how little things start reminding you of someone special.
+A random song starts playing and suddenly I think of you. I see something cute and immediately wish I could show it to you. Something funny happens and my first thought is that I want to tell you about it. It's funny how one person can become connected to so many ordinary little things.
 
-Main tumhe miss karta hoon, but I never want you to feel that you have to be available all the time. Apna time lo, apni duniya enjoy karo, apne dreams chase karo. Jab bhi hum baat karein, I want it to feel natural and happy. 💗`
+I love our conversations, whether they last for hours or are just a few simple messages. I love those moments when we share random thoughts and forget about everything else for a while. Even the simplest conversations can become beautiful memories.
+
+But my babby, I also want you to enjoy your own time, follow your interests and focus on everything that matters to you. You never need to feel pressured to reply instantly or always be available. I want our conversations to happen because we both genuinely enjoy them.
+
+Until our next conversation, remember that someone is wishing you the happiest little moments. I miss you, my sweethearttt. 💗`
     },
     {
-      title: "My favourite notification",
-      text: `Hellooo meri babbygurl 💗
+      title: "My Favourite Notification",
+      text: `Helloooo my babbygirllll, my favourite notification. 💗
 
-Tumhara naam screen par dekhna honestly ek alag hi smile le aata hai. Chahe message chhota ho, random ho, ya sirf ek silly emoji — it still feels special because it came from you.
+There is something so adorable about seeing your name appear on my screen. It doesn't matter whether it's a long message, a random picture, a silly joke or just a tiny update about your day. It makes me happy because it's a little piece of your world that you're sharing with me.
 
-Mujhe humari random conversations pasand hain, woh baatein jinka koi topic nahi hota, woh silly jokes jo sirf humein funny lagte hain, aur woh moments jab time ka pata hi nahi chalta. I hope hum hamesha ek dusre se openly baat kar sakein, bina kisi hesitation ke.
+I love the conversations that begin without any particular topic. The random questions, the unexpected jokes, the teasing, the silly discussions and those moments when we somehow end up talking about the most unrelated things.
 
-Aur haan, meri cutuuu, tumhare messages ke saath tumhari smile bhi complimentary bhejna kabhi mat bhoolna. Hehe. 💗`
+I hope we always feel comfortable sharing our thoughts with each other. I want us to be able to laugh together, talk honestly, listen patiently and never feel that we need to hide our real feelings.
+
+And one more thing, my cutuuu babbyjaann: whenever you send me a message, please imagine a little smile travelling with it. Hehe. You make my ordinary days feel special. 💗`
     },
     {
-      title: "For your difficult days",
-      text: `Meri sweethearttt, agar kabhi tumhara din achha na ho, toh yeh letter tumhare liye hai. 💗
+      title: "For Your Difficult Days",
+      text: `My sweetest sweethearttt, this letter is especially for the days when everything feels a little too much. 💗
 
-Tumhe har cheez ka answer turant dhoondhne ki zaroorat nahi. Kabhi kabhi bas breathe karna, paani peena, thoda rest karna aur khud ko time dena enough hota hai. You are allowed to have bad days. You are allowed to change your mind. You are allowed to ask for space.
+I know that life isn't always easy. Sometimes things don't go as planned, sometimes your mind gets full of thoughts, and sometimes you may not even understand exactly why you feel a certain way. You don't need to have every answer immediately.
 
-Main chahta hoon tumhe hamesha respect, patience aur understanding mile — mujhse bhi. Agar kabhi main kuch samajh na paaun, toh mujhe batana; main sunne aur seekhne ki koshish karunga. You matter, meri jaan. A lot. 💗`
+Please remember that you are allowed to take breaks. You are allowed to feel disappointed, to change your mind, to ask for some space and to take things at your own pace. Your feelings are important, even when you cannot find the perfect words to explain them.
+
+I want to become better at listening to you, understanding your perspective and respecting what you need. I may not always know the perfect thing to say, but I can always try to be patient and thoughtful.
+
+My jaan, you deserve peaceful days, genuine happiness and people who treat your feelings with care. Be gentle with yourself. You are doing better than you think. Sending you the warmest huggg. 💗`
     },
     {
-      title: "Your little quirks",
-      text: `Meri drama queen, meri pyaari si cutieee 😭💗
+      title: "Your Little Quirks",
+      text: `My drama queeeennn, my adorable little cutieee. 💗
 
-Tumhari little quirks hi toh tumhe tum banati hain. Tumhara random excitement, kabhi extra cute ho jaana, kabhi silly si baat par hasna, kabhi apne mood mein rehna — I find these things adorable.
+You know what? Sometimes the smallest things are the most memorable. Your random excitement, your funny expressions, your little habits, your unexpected reactions and all those tiny details make you wonderfully unique.
 
-Main nahi chahta ki tum apni personality ko kisi ke liye change karo. Tumhe jo pasand hai woh pasand rakho, jo dreams hain unke peeche jao, aur jo boundaries hain unhe confidently rakho. I want to keep discovering all the little things that make you happy.
+I love discovering these little things about you. They make me smile because they remind me that nobody else is exactly like you. You have your own way of expressing yourself, your own interests, your own thoughts and your own beautiful personality.
 
-Stay your own favourite person too, meri penguinnn. 💗`
+I never want you to feel that you have to hide the things that make you different. Keep enjoying what you love, keep exploring your interests and keep becoming the person you want to be.
+
+I hope you always feel free to be yourself, without worrying about being judged. Stay adorable, stay curious and stay wonderfully you, my penguinnn. 💗`
     },
     {
-      title: "A thousand tiny thank-yous",
-      text: `Thank youuu meri betuuu, for the little things. 💗
+      title: "A Thousand Tiny Thank-Yous",
+      text: `Thank youuu, my beautiful betuuu, for all the little things. 💗
 
-Thank you for the conversations, the laughs, the memories, the random updates, and the moments that may look ordinary but mean something to me. Thank you for letting me know little pieces of your world.
+Thank you for the conversations, the laughter, the random updates, the memories and the moments that might look ordinary to everyone else but mean something special to me.
 
-Main har ek moment ko grand gesture nahi banana chahta. Kabhi ek simple good morning, kabhi ek silly joke, kabhi ek peaceful conversation — these are beautiful too. I hope I also make you feel appreciated in small, everyday ways.
+Thank you for sharing little pieces of your world with me. Thank you for letting me know about the things that make you happy, the things that annoy you, the songs you enjoy and the random thoughts that cross your mind.
 
-You deserve care that is consistent, gentle and genuine. Sending you the biggest virtual huggg, meri jaan. 💗`
+I don't believe every beautiful moment needs to be a grand surprise. Sometimes happiness is found in a simple good morning message, a silly conversation, a shared joke or a peaceful moment when you feel understood.
+
+I hope I also make you feel appreciated in those small everyday ways. I want to keep making genuine efforts, noticing the little things and showing you that your presence matters.
+
+Sending you a million virtual hugs and endless affection, my jaan. Thank you for being you. 💗`
     },
     {
-      title: "If I could send you a hug",
-      text: `Meri cutuuu babbyjaann, imagine ek bohot tight sa virtual huggg 🤗💗
+      title: "If I Could Send You A Hug",
+      text: `My cutuuu babbyjaann, imagine the biggest, warmest and most comfortable huggg ever. 💗
 
-Aisa hug jisme tumhe kuch explain na karna pade, kuch prove na karna pade, bas ek moment ke liye relax kar sako. I hope life gives you peaceful mornings, safe people, good opportunities and countless reasons to feel proud of yourself.
+A hug where you don't need to explain anything, prove anything or pretend to be okay. Just a little moment where you can relax, breathe and feel comfortable being yourself.
 
-Main chahta hoon tum apne goals ke liye excited raho, apne interests explore karo aur apni happiness ko priority do. Tumhari duniya bohot beautiful ho, meri Lakshitaaa. And whenever you need a little reminder to be gentle with yourself, come back to this note. 💗`
+I wish you peaceful mornings, beautiful opportunities, exciting adventures and people who genuinely appreciate your presence. I hope you discover new things, achieve your dreams and create memories that you will remember with the biggest smile.
+
+I want you to feel proud of your own journey. Celebrate the little victories, give yourself credit for your efforts and never underestimate how much you can achieve.
+
+You have an entire world of possibilities waiting for you, my Lakshitaaa. Keep exploring it, keep growing and keep choosing the things that make your heart happy.
+
+Until I can give you a real hug, please accept this little virtual one from your Rishuuu. 💗`
     },
     {
-      title: "My favourite kind of magic",
-      text: `Meri jaan, mere liye magic hamesha fireworks ya grand surprises nahi hota. Kabhi kabhi magic ek simple conversation hoti hai, kisi ka naam sunke smile aa jaana, ya kisi random moment ka memory ban jaana. 💗
+      title: "My Favourite Kind Of Magic",
+      text: `My jaan, do you know what my favourite kind of magic is? 💗
 
-Tumhare saath share kiye hue aise hi little moments mere liye special hain. I don't want to rush through them. I want to notice them, appreciate them and be present in them.
+It isn't always about grand surprises, beautiful destinations or extraordinary moments. Sometimes magic is simply having a conversation that makes you forget about the time. Sometimes it is hearing someone's name and smiling without even knowing why.
 
-Thank you for making some ordinary days feel a little more colourful. I hope main bhi tumhari life mein comfort, laughter aur kindness add kar paaun. Bas itna sa wish hai, meri sweethearttt. 💗`
+Sometimes it is finding a random little thing and immediately thinking of showing it to someone special. Sometimes it is remembering a funny moment and laughing all over again.
+
+Those simple moments are beautiful because they happen naturally. They don't need to be perfect or carefully planned. They just need to be genuine.
+
+I want to appreciate the little memories we create instead of rushing past them. I hope I can add laughter, warmth and kindness to your everyday life, just as you have added so many beautiful thoughts to mine.
+
+Thank you for being part of my story, my sweethearttt. 💗`
     },
     {
-      title: "You deserve the softest love",
-      text: `Meri pyaari Lakshitaaa 💗
+      title: "You Deserve The Softest Love",
+      text: `My beautiful Lakshitaaa, I want you to remember something very important. 💗
 
-You deserve a kind of love that doesn't make you question your worth. A love that listens, respects your no, celebrates your wins, understands your quiet days and gives you room to grow. I want to keep learning how to show care in that way.
+You deserve a love that makes you feel respected, appreciated and understood. A love that listens when you speak, celebrates your achievements, respects your boundaries and gives you space to become the person you dream of being.
 
-Main perfect nahi hoon, aur kabhi kabhi mujhse mistakes bhi hongi. But I want to own them, communicate honestly and make an effort instead of assuming I know everything. Tumhari feelings mere liye important hain, babby. Always. 💗`
+You deserve kindness not only on special occasions but also during ordinary days. You deserve honest conversations, patience during misunderstandings and the freedom to express your feelings without being afraid of judgement.
+
+I know I am not a perfect person. I will have things to learn, and sometimes I might make mistakes. But I want to take responsibility for them, communicate honestly and keep improving the way I express my care.
+
+Your feelings matter to me, babby. I hope my words and actions always remind you that you deserve gentleness, respect and genuine happiness.
+
+Never settle for believing that you are anything less than worthy of beautiful things. 💗`
     },
     {
-      title: "A note for your dreams",
-      text: `Meri ambitious si babbyyy, yeh letter tumhare dreams ke naam. 💗
+      title: "A Note For Your Dreams",
+      text: `My ambitious babbyyyy, this little letter is all about your dreams. 💗
 
-I hope tum woh sab achieve karo jiske liye tum mehnat karti ho. I hope tum naye experiences lo, naye places dekho, naye skills seekho aur apne aap par proud feel karo. Tumhari identity sirf kisi relationship tak limited nahi hai — tumhari apni beautiful duniya, goals aur possibilities hain.
+I hope you achieve everything you work so hard for. I hope you discover new interests, learn exciting things, visit beautiful places and experience opportunities that make you proud of yourself.
 
-Main tumhe grow karte hue dekhna chahta hoon, cheer karna chahta hoon, aur tumhari achievements par genuinely khush hona chahta hoon. Keep shining, meri cutieee. The world has so much waiting for you. 💗`
+Never make your dreams smaller just because something feels difficult today. You are allowed to aim high, change directions, make mistakes and begin again. Your journey belongs to you, and you deserve the freedom to build it in your own way.
+
+I want to celebrate your achievements, even the tiny ones that other people might not notice. I want to see you excited about your future and confident about the possibilities ahead of you.
+
+And please remember that your identity is so much bigger than any relationship. You have your own personality, ambitions, talents and beautiful individuality.
+
+Keep growing, keep learning and keep shining, my cutieee. I will always be cheering for your happiness. 💗`
     },
     {
-      title: "Our silly little memories",
-      text: `Oiii meri penguinnn, kabhi kabhi humari sabse funny memories woh hoti hain jo plan hi nahi hoti. 💗
+      title: "Our Silly Little Memories",
+      text: `Helloooo my penguinnn, let's talk about our silly little memories. 💗
 
-Random conversations, unexpected jokes, chhoti si teasing, silly nicknames aur woh moments jahan hum khud hi apni baaton par hasne lagte hain. I hope hum aise hi aur memories banayein — simple, genuine and full of laughter.
+Sometimes the best memories are the ones that were never planned. Random conversations, unexpected jokes, little moments of teasing, adorable nicknames and those situations where we end up laughing about something completely ridiculous.
 
-Life hamesha cinematic nahi hoti, and that's okay. Mujhe real moments pasand hain, jahan hum dono apne aap ho sakein. Thank you for every little memory so far, meri betu. 💗`
+I love the idea of collecting more of these moments together. Not because every day needs to be extraordinary, but because ordinary moments can become meaningful when we genuinely enjoy them.
+
+I hope we keep making memories that feel natural and honest. I hope we continue discovering new things about each other, sharing our favourite songs, talking about random topics and finding reasons to laugh.
+
+Life doesn't always have to feel like a movie. Sometimes the simplest moments are the ones worth remembering the most.
+
+Thank you for all the memories we have created so far, my beautiful betuuu. Here's to many more little moments filled with happiness. 💗`
     },
     {
-      title: "When words fall short",
-      text: `Meri babbyjaann, kabhi kabhi words sach mein kam pad jaate hain. 💗
+      title: "When Words Fall Short",
+      text: `My babbyjaann, sometimes even the longest paragraphs feel too small for everything I want to express. 💗
 
-Main "I love you" bolta hoon, but uske peeche itni saari feelings hoti hain — care, admiration, gratitude, excitement, respect, affection aur tumhari khushi ke liye ek genuine wish. I may not always express everything perfectly, but I hope my actions slowly show what my words are trying to say.
+When I say I love you, there are so many feelings behind those three little words. There is affection, admiration, gratitude, excitement, respect and a genuine wish to see you happy.
 
-Tumhe kabhi guess karne ki zaroorat na pade ki tumhari baat suni ja rahi hai ya nahi. I want to keep communicating clearly and lovingly. I loveeeee youuu, meri jaan. 💗`
+I love learning about your thoughts. I love hearing about your day. I love discovering the little things that make you excited and understanding the things that matter to you.
+
+I may not always express everything perfectly, and sometimes I might struggle to find the right words. But I hope that with time, my actions show the care that my words are trying to describe.
+
+I want us to communicate openly, understand each other better and never take each other's feelings for granted.
+
+So whenever you read this, remember that these words come from a heart that is genuinely grateful to have you in its life.
+
+I loveeeee youuu, my sweetest jaan. More than this little letter could ever explain. 💗`
     },
     {
-      title: "A little reminder: you're enough",
-      text: `Meri sweetheart, ek baat yaad rakhna: tum already enough ho. 💗
+      title: "A Little Reminder: You're Enough",
+      text: `My sweethearttt, I want to leave you with one of the most important reminders in this entire website: you are already enough. 💗
 
-Tumhe kisi aur jaisa banne ki zaroorat nahi, har kisi ko impress karne ki zaroorat nahi, aur har din productive ya perfect hone ki bhi zaroorat nahi. Tum ek human ho, with moods, dreams, strengths, doubts and so many lovely little qualities.
+You don't need to become somebody else to deserve happiness. You don't need to impress everyone, meet impossible expectations or have everything figured out to be worthy of love and respect.
 
-Please apne aap se softly baat kiya karo. Apni achievements celebrate karna, mistakes se seekhna, aur rest ko guilt ke bina lena. I hope you always see how valuable you are, meri Lakshitaaa. 💗`
+You are allowed to have strengths and weaknesses. You are allowed to make mistakes, learn new things, change your opinions and take your time. None of those things make you any less valuable.
+
+Please remember to celebrate your achievements, even when they seem small. Give yourself credit for the difficult things you manage to do. Speak to yourself with kindness, especially on the days when you feel disappointed.
+
+I hope you never forget that your individuality is something beautiful. Your dreams matter, your happiness matters and your peace matters.
+
+Always be your own favourite person too, my Lakshitaaa. You deserve that kindness from yourself. 💗`
     },
     {
-      title: "My favourite goodnight wish",
-      text: `Goodnighttt meri cutuuu babbyyy 🌙💗
+      title: "My Favourite Goodnight Wish",
+      text: `Goodnighttt my cutest babbyyyy, my little sweethearttt. 💗
 
-I hope tumhari raat peaceful ho, mind halka ho, aur kal ka din tumhare liye kuch achha lekar aaye. Agar aaj ka din tiring tha toh please thoda rest karna. Agar achha tha toh uski khushi enjoy karna. And if it was somewhere in between, that's okay too.
+I hope your nights are peaceful, your dreams are beautiful and your mornings bring something lovely into your life. If today was tiring, I hope you get enough rest. If today was wonderful, I hope you carry that happiness into tomorrow.
 
-Sending you a forehead kiss in imagination, a warm huggg and lots of pyaar. Sweet dreams meri jaan, meri betuuu, meri penguinnn. 💗`
+You don't have to think about everything at once. Tomorrow is another opportunity to try new things, enjoy little moments and make memories. For now, just take a deep breath and allow yourself to relax.
+
+Imagine a warm hug, a gentle forehead kiss and someone wishing you the sweetest dreams. That's exactly the little feeling I wanted to send through this letter.
+
+Sleep peacefully, my jaan. May tomorrow be kinder, brighter and filled with little reasons to smile.
+
+Sweet dreams, my betuuu, my penguinnn, my beautiful Lakshitaaa. I loveeeee youuu. 💗`
     },
     {
-      title: "I am cheering for you",
-      text: `Meri malkinnn, main tumhare liye cheer kar raha hoon — even for the little wins that nobody else notices. 💗
+      title: "I Am Always Cheering For You",
+      text: `My beautiful malkinnn, I hope you know that your little victories deserve to be celebrated too. 💗
 
-Aaj tumne kuch difficult complete kiya, apne liye stand liya, kisi problem ko face kiya, ya bas ek hard day get through kiya — all of it counts. I hope tum khud ko credit dena seekho.
+Sometimes people only notice the big achievements, but I hope you also recognise the smaller steps you take every day. Completing something difficult, standing up for yourself, learning something new, facing a fear or simply getting through a challenging day — all of these things count.
 
-Tumhari happiness, confidence aur peace important hain. Keep going at your own pace. Main chahta hoon tum apni life ko apne tareeke se beautiful banao. Proud of you, babby. 💗`
+You should be proud of the effort you put into your life, even when the results take time to appear. Your progress doesn't need to look like anybody else's.
+
+I want you to keep believing in your abilities and exploring what makes you happy. You deserve to build a life that feels meaningful to you.
+
+Keep going at your own pace, my babby. Take breaks when you need them, celebrate when you succeed and never stop believing in the possibilities ahead.
+
+I am sending you the biggest cheer and the warmest smile. Proud of you, my cutieee. 💗`
     },
     {
-      title: "A promise to keep learning",
-      text: `Meri jaan, main tumse ek simple sa promise karna chahta hoon. 💗
+      title: "A Promise To Keep Learning",
+      text: `My jaan, there is a little promise I want to make to you. 💗
 
-Main yeh promise nahi karunga ki main kabhi galti nahi karunga, kyunki main bhi seekh raha hoon. But I want to keep listening, keep communicating, apologise when I am wrong, respect your boundaries and never treat your feelings casually.
+I won't promise that I will always know the perfect words or that I will never make a mistake. I am human too, and there will always be things I need to learn.
 
-I want our conversations to feel safe, our laughter to feel natural, and our memories to feel honest. We both deserve kindness. Thank you for being you, meri cutieee. 💗`
+But I want to keep listening when you speak, understand your perspective instead of making assumptions, communicate honestly and apologise when I am wrong.
+
+I want to respect your boundaries, appreciate your individuality and remember that your feelings deserve to be taken seriously. I want our conversations to feel comfortable, our laughter to feel natural and our memories to remain genuine.
+
+I hope we continue learning about each other instead of expecting each other to be perfect. We both deserve patience, kindness and understanding.
+
+Thank you for being yourself, my beautiful cutieee. I hope we keep growing as individuals and creating happy memories together. 💗`
     },
     {
-      title: "The last letter, not the last feeling",
-      text: `Meri sabse pyaari Lakshitaaa, yeh last letter hai, but meri taraf se pyaar aur good wishes ka end nahi. 💗
+      title: "The Last Letter, Not The Last Feeling",
+      text: `My sweetest Lakshitaaa, this might be the last letter in this little collection, but it is definitely not the end of all the beautiful things I want to tell you. 💗
 
-Agar tumne yahaan tak read kiya, toh thank youuu meri babbyjaann. Maine har section mein thoda sa apna dil rakha hai — kabhi silly words mein, kabhi long paragraphs mein, kabhi photos ke through. I hope tumhe is little website mein warmth feel hui ho.
+If you have reached this far, thank you for spending your time exploring this little website. I hope every page brought a smile to your face and every photograph reminded you of something lovely.
 
-I love your smile, your individuality, your dreams and all the little things that make you you. Keep being curious, keep laughing, keep growing and keep choosing what makes you happy. No pressure, just genuine affection.
+I made this because I wanted to give you something personal. Something filled with pictures, memories, little details and words that came from my heart. It may be a small website, but every part of it carries a little piece of my affection for you.
 
-Hamesha khush rehna meri betuuu. Sending infinite hugs and pyaar. I loveeeee youuu sooooo muchhh. 💗
+I admire your smile, your individuality, your dreams and all the little qualities that make you the person you are. I hope you continue laughing, exploring, learning and choosing the things that make you happy.
+
+No pressure to be perfect, no expectations to have every answer. Just keep being your beautiful self.
+
+Stay happy, my betuuu. Keep shining, my sweethearttt. Sending you infinite hugs and endless love.
+
+I loveeeee youuu sooooo muchhh, my cutuuu babbyjaann. 💗
 
 With all my love,
 Your Rishuuu 💗`
     }
   ];
 
-  // Put a photo in each main section.
+  // PUT PHOTOS IN THE MAIN SECTIONS
   function setPhoto(id, index) {
     const img = document.getElementById(id);
-    if (img) img.src = photos[index % photos.length];
+    if (img) {
+      img.src = photos[index % photos.length];
+    }
   }
 
   setPhoto("heroPhoto", 0);
@@ -241,7 +339,7 @@ Your Rishuuu 💗`
   setPhoto("promisePhoto", 18);
   setPhoto("finalPhoto", photos.length - 1);
 
-  // LETTER NAVIGATION: every letter gets its own photo.
+  // LETTER NAVIGATION
   let currentLetter = 0;
 
   const letterNumber = document.getElementById("letterNumber");
@@ -261,66 +359,87 @@ Your Rishuuu 💗`
     const number = String(currentLetter + 1).padStart(2, "0");
     const total = String(letters.length).padStart(2, "0");
 
-    letterNumber.textContent = `LETTER ${number} / ${total}`;
-    letterCounter.textContent = `${number} / ${total}`;
-    letterTitle.textContent = item.title;
-    letterText.textContent = item.text;
+    if (letterNumber) letterNumber.textContent = `LETTER ${number} / ${total}`;
+    if (letterCounter) letterCounter.textContent = `${number} / ${total}`;
+    if (letterTitle) letterTitle.textContent = item.title;
+    if (letterText) letterText.textContent = item.text;
 
-    letterPhoto.src = photos[(currentLetter + 1) % photos.length];
-    letterPhotoCaption.textContent = `A little memory for letter ${number} 💗`;
+    if (letterPhoto) {
+      letterPhoto.src = photos[(currentLetter + 1) % photos.length];
+    }
 
-    prevButton.disabled = currentLetter === 0;
-    nextButton.disabled = currentLetter === letters.length - 1;
+    if (letterPhotoCaption) {
+      letterPhotoCaption.textContent = `A little memory for letter ${number} 💗`;
+    }
 
-    prevButton.style.opacity = prevButton.disabled ? ".35" : "1";
-    nextButton.style.opacity = nextButton.disabled ? ".35" : "1";
+    if (prevButton) {
+      prevButton.disabled = currentLetter === 0;
+      prevButton.style.opacity = prevButton.disabled ? ".35" : "1";
+    }
+
+    if (nextButton) {
+      nextButton.disabled = currentLetter === letters.length - 1;
+      nextButton.style.opacity = nextButton.disabled ? ".35" : "1";
+    }
 
     document.querySelectorAll(".letter-dot").forEach((dot, i) => {
       dot.classList.toggle("active", i === currentLetter);
     });
   }
 
-  letters.forEach((letter, index) => {
-    const dot = document.createElement("button");
-    dot.className = "letter-dot";
-    dot.type = "button";
-    dot.setAttribute("aria-label", `Open letter ${index + 1}`);
-    dot.addEventListener("click", () => showLetter(index));
-    dotsContainer.appendChild(dot);
-  });
+  if (dotsContainer) {
+    letters.forEach((letter, index) => {
+      const dot = document.createElement("button");
+      dot.className = "letter-dot";
+      dot.type = "button";
+      dot.setAttribute("aria-label", `Open letter ${index + 1}`);
+      dot.addEventListener("click", () => showLetter(index));
+      dotsContainer.appendChild(dot);
+    });
+  }
 
-  prevButton.addEventListener("click", () => showLetter(currentLetter - 1));
-  nextButton.addEventListener("click", () => showLetter(currentLetter + 1));
+  if (prevButton) {
+    prevButton.addEventListener("click", () => showLetter(currentLetter - 1));
+  }
+
+  if (nextButton) {
+    nextButton.addEventListener("click", () => showLetter(currentLetter + 1));
+  }
+
   showLetter(0);
 
-  // GALLERY: show all 50 uploaded pictures.
+  // GALLERY — ALL 50 PHOTOS
   const photoGrid = document.getElementById("photoGrid");
   const lightbox = document.getElementById("lightbox");
   const lightboxImage = document.getElementById("lightboxImage");
   const lightboxCaption = document.getElementById("lightboxCaption");
   let currentPhoto = 0;
 
-  photos.forEach((filename, index) => {
-    const item = document.createElement("button");
-    item.className = "photo-item";
-    item.type = "button";
-    item.setAttribute("aria-label", `Open Lakshita photo ${index + 1}`);
+  if (photoGrid) {
+    photos.forEach((filename, index) => {
+      const item = document.createElement("button");
+      item.className = "photo-item";
+      item.type = "button";
+      item.setAttribute("aria-label", `Open Lakshita photo ${index + 1}`);
 
-    const img = document.createElement("img");
-    img.src = filename;
-    img.alt = `Lakshita photo ${index + 1}`;
-    img.loading = "lazy";
+      const img = document.createElement("img");
+      img.src = filename;
+      img.alt = `Lakshita photo ${index + 1}`;
+      img.loading = "lazy";
 
-    const number = document.createElement("span");
-    number.className = "photo-number";
-    number.textContent = `♡ ${String(index + 1).padStart(2, "0")}`;
+      const number = document.createElement("span");
+      number.className = "photo-number";
+      number.textContent = `♡ ${String(index + 1).padStart(2, "0")}`;
 
-    item.append(img, number);
-    item.addEventListener("click", () => openLightbox(index));
-    photoGrid.appendChild(item);
-  });
+      item.append(img, number);
+      item.addEventListener("click", () => openLightbox(index));
+      photoGrid.appendChild(item);
+    });
+  }
 
   function openLightbox(index) {
+    if (!lightbox) return;
+
     currentPhoto = index;
     updateLightbox();
     lightbox.classList.add("open");
@@ -329,15 +448,22 @@ Your Rishuuu 💗`
   }
 
   function closeLightbox() {
+    if (!lightbox) return;
+
     lightbox.classList.remove("open");
     lightbox.setAttribute("aria-hidden", "true");
     document.body.style.overflow = "";
   }
 
   function updateLightbox() {
-    lightboxImage.src = photos[currentPhoto];
-    lightboxCaption.textContent =
-      `A little moment · ${currentPhoto + 1} / ${photos.length}`;
+    if (lightboxImage) {
+      lightboxImage.src = photos[currentPhoto];
+    }
+
+    if (lightboxCaption) {
+      lightboxCaption.textContent =
+        `A little moment · ${currentPhoto + 1} / ${photos.length}`;
+    }
   }
 
   function previousPhoto() {
@@ -350,71 +476,103 @@ Your Rishuuu 💗`
     updateLightbox();
   }
 
-  document.getElementById("closeLightbox")
-    .addEventListener("click", closeLightbox);
+  const closeLightboxButton = document.getElementById("closeLightbox");
+  const lightboxPrev = document.getElementById("lightboxPrev");
+  const lightboxNext = document.getElementById("lightboxNext");
 
-  document.getElementById("lightboxPrev")
-    .addEventListener("click", previousPhoto);
+  if (closeLightboxButton) {
+    closeLightboxButton.addEventListener("click", closeLightbox);
+  }
 
-  document.getElementById("lightboxNext")
-    .addEventListener("click", nextPhoto);
+  if (lightboxPrev) {
+    lightboxPrev.addEventListener("click", previousPhoto);
+  }
 
-  lightbox.addEventListener("click", event => {
-    if (event.target === lightbox) closeLightbox();
-  });
+  if (lightboxNext) {
+    lightboxNext.addEventListener("click", nextPhoto);
+  }
+
+  if (lightbox) {
+    lightbox.addEventListener("click", event => {
+      if (event.target === lightbox) closeLightbox();
+    });
+  }
 
   document.addEventListener("keydown", event => {
-    if (!lightbox.classList.contains("open")) return;
+    if (!lightbox || !lightbox.classList.contains("open")) return;
 
     if (event.key === "Escape") closeLightbox();
     if (event.key === "ArrowLeft") previousPhoto();
     if (event.key === "ArrowRight") nextPhoto();
   });
 
-  // BACKGROUND MUSIC: one song throughout the website.
+  // BACKGROUND MUSIC — ONE SONG THROUGHOUT THE WEBSITE
   const music = document.getElementById("bgMusic");
   const musicButton = document.getElementById("musicButton");
-  let musicPlaying = false;
 
-  musicButton.addEventListener("click", async () => {
-    if (!musicPlaying) {
-      try {
-        await music.play();
-        musicPlaying = true;
-        musicButton.textContent = "♫ Pause our song";
-      } catch (error) {
-        musicButton.textContent = "Music unavailable — check file";
-        console.error("Audio playback failed:", error);
-      }
-    } else {
-      music.pause();
-      musicPlaying = false;
-      musicButton.textContent = "♫ Play our song";
-    }
-  });
-
-  music.addEventListener("pause", () => {
-    if (musicPlaying && !music.ended) return;
-    musicPlaying = false;
-    musicButton.textContent = "♫ Play our song";
-  });
-
-  // FLOATING STARS.
-  const stars = document.getElementById("stars");
-
-  for (let i = 0; i < 65; i++) {
-    const star = document.createElement("span");
-    star.className = "star";
-    star.style.left = `${Math.random() * 100}%`;
-    star.style.top = `${Math.random() * 100}%`;
-    star.style.animationDelay = `${Math.random() * 4}s`;
-    stars.appendChild(star);
+  if (music) {
+    music.src = "song.mp3";
+    music.loop = true;
+    music.preload = "auto";
+    music.load();
   }
 
-  // FLOATING HEARTS.
+  if (music && musicButton) {
+    musicButton.textContent = "♫ Play our song";
+
+    musicButton.addEventListener("click", async () => {
+      if (music.paused) {
+        try {
+          await music.play();
+          musicButton.textContent = "♫ Pause our song";
+        } catch (error) {
+          console.error("Music playback failed:", error);
+          musicButton.textContent = "Music unavailable — check song.mp3";
+        }
+      } else {
+        music.pause();
+        musicButton.textContent = "♫ Play our song";
+      }
+    });
+
+    music.addEventListener("ended", () => {
+      musicButton.textContent = "♫ Play our song";
+    });
+
+    music.addEventListener("pause", () => {
+      musicButton.textContent = "♫ Play our song";
+    });
+
+    music.addEventListener("play", () => {
+      musicButton.textContent = "♫ Pause our song";
+    });
+
+    music.addEventListener("error", () => {
+      console.error("Could not load song.mp3. Check its filename and location.");
+      musicButton.textContent = "Music unavailable — check file";
+    });
+  }
+
+  // FLOATING STARS
+  const stars = document.getElementById("stars");
+
+  if (stars) {
+    for (let i = 0; i < 65; i++) {
+      const star = document.createElement("span");
+      star.className = "star";
+      star.style.left = `${Math.random() * 100}%`;
+      star.style.top = `${Math.random() * 100}%`;
+      star.style.animationDelay = `${Math.random() * 4}s`;
+      stars.appendChild(star);
+    }
+  }
+
+  // FLOATING HEARTS
   const heartLayer = document.getElementById("floatingHearts");
 
   function addHeart() {
+    if (!heartLayer) return;
+
     const heart = document.createElement("span");
     heart.className = "heart-float";
     heart.textContent = ["♡", "💗", "♥"][Math.floor(Math.random() * 3)];
@@ -423,13 +581,16 @@ Your Rishuuu 💗`
     heart.style.animationDuration = `${9 + Math.random() * 8}s`;
 
     heartLayer.appendChild(heart);
+
     setTimeout(() => heart.remove(), 18000);
   }
 
-  for (let i = 0; i < 8; i++) {
-    setTimeout(addHeart, i * 700);
-  }
+  if (heartLayer) {
+    for (let i = 0; i < 8; i++) {
+      setTimeout(addHeart, i * 700);
+    }
 
-  setInterval(addHeart, 1800);
+    setInterval(addHeart, 1800);
+  }
 
 });
